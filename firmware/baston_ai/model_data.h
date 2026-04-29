@@ -1,9 +1,7 @@
 /**
  * BASTON - Datos del Modelo TFLite
- * Bastón V2 - Gina Alvarado & Samuel Cuta Barrera
+ * Bastón V2 - Gina Alvarado, Samuel Cuta Barrera, y Daniel  Caicedo y Maria  Escobar 
  * 
- * PLACEHOLDER - Reemplazar con modelo real entrenado en Colab.
- * Generar con: xxd -i modelo.tflite > model_data.h
  *
  * Arquitectura: Input[1,32,13] -> Conv1D(16) -> MaxPool -> Conv1D(32) ->
  *               MaxPool -> Flatten -> Dense(64) -> Dense(5,softmax)

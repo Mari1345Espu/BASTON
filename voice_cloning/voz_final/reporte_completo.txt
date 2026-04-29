@@ -1,0 +1,26 @@
+=================================================================
+  BASTON V2 - Reporte de Clonación de Voz
+  2026-04-18 20:51:35
+=================================================================
+
+  Épocas: 80 | LR: 5e-06
+  Dispositivo: cuda
+
+  Frase                        SNR    Dur   Sil%    Sim
+  ───────────────────────────────────────────────────────
+  Bastón inteligente activ   23.7  2.34  33.9 0.994
+  Conectando                 24.6  0.77  23.9 0.976
+  Conexión establecida       26.4  1.28  29.1 0.966
+  Nivel de batería           14.1  1.09  16.9 0.973
+  Sistema funcionando corr   17.0  2.72  20.1 0.986
+  Se detectó un problema     29.3  1.57  32.9 0.990
+  Apagando sistema           17.8  1.25  23.1 0.983
+  No entendí el comando      16.3  1.60  17.2 0.974
+  Obstáculo detectado        28.7  1.86  32.4 0.987
+
+─────────────────────────────────────────────────────────────────
+  RESUMEN:
+    Similitud voz: 0.981 | Calidad: EXCELENTE
+    SNR promedio: 22.0 dB
+    Duración total: 14.5s
+    Flash ESP32: 452.0 KB

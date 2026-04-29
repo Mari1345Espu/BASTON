@@ -1,0 +1,134 @@
+{
+  "fecha": "2026-04-18T20:51:35.231574",
+  "entrenamiento": {
+    "modo": "fine-tune",
+    "modelo": "xtts_v2",
+    "dispositivo": "cuda",
+    "epocas": 80,
+    "batch_size": 2,
+    "learning_rate": 5e-06,
+    "steps_totales": 160,
+    "loss_inicial": 4.35477876663208,
+    "loss_final": 0.411661833524704,
+    "mejor_loss": 0.23193097114562988,
+    "tiempo_seg": 130.95782089233398,
+    "fecha": "2026-04-18T20:49:43.502280"
+  },
+  "frases": {
+    "bienvenido": {
+      "texto": "Bastón inteligente activado",
+      "calidad": {
+        "duracion_s": 2.336,
+        "snr_db": 23.657129287719727,
+        "rms": 0.0972384512424469,
+        "silencio_pct": 33.85327482876712,
+        "rango_dinamico_db": 33.301273345947266,
+        "zcr": 0.11510367892976589
+      },
+      "similitud_voz": 0.9939764738082886
+    },
+    "conectando": {
+      "texto": "Conectando",
+      "calidad": {
+        "duracion_s": 0.768,
+        "snr_db": 24.61379623413086,
+        "rms": 0.18376459181308746,
+        "silencio_pct": 23.933919270833336,
+        "rango_dinamico_db": 33.985389709472656,
+        "zcr": 0.08236347358997315
+      },
+      "similitud_voz": 0.9756442904472351
+    },
+    "conectado": {
+      "texto": "Conexión establecida",
+      "calidad": {
+        "duracion_s": 1.28,
+        "snr_db": 26.37465476989746,
+        "rms": 0.15471617877483368,
+        "silencio_pct": 29.130859375,
+        "rango_dinamico_db": 29.67053985595703,
+        "zcr": 0.18355388446701498
+      },
+      "similitud_voz": 0.9659978151321411
+    },
+    "bateria_info": {
+      "texto": "Nivel de batería",
+      "calidad": {
+        "duracion_s": 1.088,
+        "snr_db": 14.08229923248291,
+        "rms": 0.19740413129329681,
+        "silencio_pct": 16.87155330882353,
+        "rango_dinamico_db": 20.4979248046875,
+        "zcr": 0.09318090423392889
+      },
+      "similitud_voz": 0.9729982614517212
+    },
+    "estado_ok": {
+      "texto": "Sistema funcionando correctamente",
+      "calidad": {
+        "duracion_s": 2.72,
+        "snr_db": 17.018211364746094,
+        "rms": 0.1305810809135437,
+        "silencio_pct": 20.050551470588236,
+        "rango_dinamico_db": 33.17337417602539,
+        "zcr": 0.14549966681219698
+      },
+      "similitud_voz": 0.9864166975021362
+    },
+    "estado_error": {
+      "texto": "Se detectó un problema",
+      "calidad": {
+        "duracion_s": 1.568,
+        "snr_db": 29.25398826599121,
+        "rms": 0.1420958936214447,
+        "silencio_pct": 32.916135204081634,
+        "rango_dinamico_db": 35.195457458496094,
+        "zcr": 0.13712281261210985
+      },
+      "similitud_voz": 0.9899664521217346
+    },
+    "apagando": {
+      "texto": "Apagando sistema",
+      "calidad": {
+        "duracion_s": 1.248,
+        "snr_db": 17.769939422607422,
+        "rms": 0.11951296776533127,
+        "silencio_pct": 23.05188301282051,
+        "rango_dinamico_db": 34.02346420288086,
+        "zcr": 0.1255571693293935
+      },
+      "similitud_voz": 0.9827638268470764
+    },
+    "no_entendi": {
+      "texto": "No entendí el comando",
+      "calidad": {
+        "duracion_s": 1.6,
+        "snr_db": 16.27580451965332,
+        "rms": 0.18654616177082062,
+        "silencio_pct": 17.2265625,
+        "rango_dinamico_db": 35.56438446044922,
+        "zcr": 0.09594124770498848
+      },
+      "similitud_voz": 0.9740445017814636
+    },
+    "obstaculo_cerca": {
+      "texto": "Obstáculo detectado",
+      "calidad": {
+        "duracion_s": 1.856,
+        "snr_db": 28.744230270385742,
+        "rms": 0.15632949769496918,
+        "silencio_pct": 32.36462823275862,
+        "rango_dinamico_db": 34.3104248046875,
+        "zcr": 0.11153392827075265
+      },
+      "similitud_voz": 0.9872171878814697
+    }
+  },
+  "resumen": {
+    "similitud_promedio": 0.9810028341081407,
+    "snr_promedio": 21.976672596401638,
+    "duracion_total": 14.464,
+    "flash_kb": 452.0,
+    "calidad_clonacion": "EXCELENTE"
+  }
+}

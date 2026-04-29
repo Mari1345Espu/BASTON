@@ -1,0 +1,81 @@
+============================================================
+  BASTON V2 - Reporte de Calidad de Audio
+  2026-04-18 13:02:52
+============================================================
+
+[TTS_BIENVENIDO] "Bastón inteligente activado"
+  duracion_s          : 2.6640
+  snr_db              : 78.5677
+  rms                 : 0.0714
+  silencio_pct        : 54.3895
+  rango_dinamico_db   : 38.9508
+  zcr                 : 0.1103
+
+[TTS_CONECTANDO] "Conectando"
+  duracion_s          : 1.7280
+  snr_db              : 77.9154
+  rms                 : 0.0596
+  silencio_pct        : 72.9782
+  rango_dinamico_db   : 35.4199
+  zcr                 : 0.0837
+
+[TTS_CONECTADO] "Conexión establecida"
+  duracion_s          : 2.3520
+  snr_db              : 80.0528
+  rms                 : 0.0830
+  silencio_pct        : 53.1091
+  rango_dinamico_db   : 35.9598
+  zcr                 : 0.1711
+
+[TTS_BATERIA_INFO] "Nivel de batería"
+  duracion_s          : 2.0160
+  snr_db              : 80.8897
+  rms                 : 0.0860
+  silencio_pct        : 57.5831
+  rango_dinamico_db   : 37.5519
+  zcr                 : 0.0642
+
+[TTS_ESTADO_OK] "Sistema funcionando correctamente"
+  duracion_s          : 3.0240
+  snr_db              : 79.0025
+  rms                 : 0.0773
+  silencio_pct        : 51.1512
+  rango_dinamico_db   : 44.0667
+  zcr                 : 0.1545
+
+[TTS_ESTADO_ERROR] "Se detectó un problema"
+  duracion_s          : 2.2080
+  snr_db              : 77.7819
+  rms                 : 0.0626
+  silencio_pct        : 62.8567
+  rango_dinamico_db   : 42.5575
+  zcr                 : 0.1087
+
+[TTS_APAGANDO] "Apagando sistema"
+  duracion_s          : 2.1120
+  snr_db              : 78.0518
+  rms                 : 0.0645
+  silencio_pct        : 60.7599
+  rango_dinamico_db   : 42.1037
+  zcr                 : 0.1391
+
+[TTS_NO_ENTENDI] "No entendí el comando"
+  duracion_s          : 2.2800
+  snr_db              : 78.8344
+  rms                 : 0.0703
+  silencio_pct        : 56.6091
+  rango_dinamico_db   : 34.4998
+  zcr                 : 0.0668
+
+[TTS_OBSTACULO_CERCA] "Obstáculo detectado"
+  duracion_s          : 2.2560
+  snr_db              : 77.1395
+  rms                 : 0.0587
+  silencio_pct        : 66.1735
+  rango_dinamico_db   : 40.7257
+  zcr                 : 0.1250
+
+────────────────────────────────────────────────────────────
+RESUMEN
+  Frases: 9 | SNR prom: 78.7dB
+  Duración total: 20.6s | Flash: 645.0KB
